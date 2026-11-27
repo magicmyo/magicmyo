@@ -20,6 +20,12 @@ A personal media library for the web and Windows. It indexes local video files s
 
 [Explore LuxFlix](https://luxflix.app/)
 
+### Offline AI Tutor
+
+Auckland University of Technology STEM project for rural learners with limited internet access. Students connect to a Raspberry Pi hotspot and ask questions through a browser. A Python and Flask backend runs the tutoring workflow with a local language model and can look up learning notes stored on the device.
+
+[View source](https://github.com/magicmyo/offline_ai_tutor) · [Read the project report](https://github.com/magicmyo/offline_ai_tutor/blob/main/Personalized_Offline_Capable_AI_Tutoring_Agent_for_Rural_Education_final.pdf)
+
 ## Enterprise work
 
 - **Healthcare applications at NCS** — Owned application changes, deployments, and Level 2 production support for Singapore Ministry of Health systems. Built log monitoring and notifications, automated backups and data cleanup, and mentored three junior developers.
