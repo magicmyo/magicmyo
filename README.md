@@ -14,6 +14,33 @@ An open-source LaTeX editor that compiles documents to PDF in the browser using 
 
 [Try LightLaTeX](https://lightlatex.com/) · [View source](https://github.com/magicmyo/lightlatex_pwa)
 
+**Usage, 1 October to 20 November 2026** — Google Analytics recorded 324 new users and 59 returning users across at least seven countries. Organic Google search was the largest recorded acquisition source, accounting for 207 active users. I relied on search and word of mouth with no marketing budget.
+
+<details>
+<summary>LightLaTeX screenshots</summary>
+
+**Landing page**
+
+![LightLaTeX landing page with offline editing and compilation features](assets/lightlatex/landing-page.png)
+
+**Project dashboard**
+
+![LightLaTeX project dashboard with search and project creation options](assets/lightlatex/project-dashboard.png)
+
+**Research paper in the editor**
+
+![LightLaTeX source editor beside a compiled research paper](assets/lightlatex/research-paper-editor.png)
+
+**CV in the editor**
+
+![LightLaTeX source editor beside a compiled CV](assets/lightlatex/cv-editor.png)
+
+**Usage snapshot**
+
+![LightLaTeX Google Analytics snapshot for 1 October to 20 November 2026](assets/lightlatex/usage-snapshot.png)
+
+</details>
+
 ### LuxFlix
 
 A personal media library for the web and Windows. It indexes local video files so you can browse by genre, search titles, and keep a watchlist.
