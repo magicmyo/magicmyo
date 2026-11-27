@@ -1,0 +1,38 @@
+# Myo Thu Htet (Elliot)
+
+**Senior Full-Stack Developer · Auckland, New Zealand**
+
+I build and support enterprise web applications, REST APIs, and system integrations. I have over seven years of commercial experience in Singapore across healthcare, loyalty CRM, education, and event management. My main stack is C#, .NET, and SQL Server.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/myothuhtet/)
+
+## Projects
+
+### LightLaTeX
+
+An open-source LaTeX editor that compiles documents to PDF in the browser using WebAssembly. It supports multi-file projects, live PDF previews, and offline editing and compilation after the initial setup.
+
+[Try LightLaTeX](https://lightlatex.com/) · [View source](https://github.com/magicmyo/lightlatex_pwa)
+
+### LuxFlix
+
+A personal media library for the web and Windows. It indexes local video files so you can browse by genre, search titles, and keep a watchlist.
+
+[Explore LuxFlix](https://luxflix.app/)
+
+## Enterprise work
+
+- **Healthcare applications at NCS** — Owned application changes, deployments, and Level 2 production support for Singapore Ministry of Health systems. Built log monitoring and notifications, automated backups and data cleanup, and mentored three junior developers.
+- **Loyalty CRM at Memberson** — Built membership, rewards, and promotions features and supported client integrations. Reduced data migration processing time from two hours to 15 minutes by cleaning source data and optimising SQL queries.
+
+## Technical skills
+
+- **Backend and data** — C#, .NET, ASP.NET, SQL Server, REST APIs, RabbitMQ
+- **Frontend** — React, TypeScript, AngularJS
+- **Operations** — PowerShell, Docker, Git, deployments and production support
+
+## Education and recognition
+
+- Master of Computer and Information Sciences, Auckland University of Technology (2026)
+- Graduate Diploma in Systems Analysis, National University of Singapore (2017)
+- Second place as a team in the CSEA × EY Cybersecurity CTF Challenge at AUT (2025)
