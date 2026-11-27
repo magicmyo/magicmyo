@@ -78,7 +78,7 @@ A Raspberry Pi IoT prototype that detects wet footwear at an entrance. A pressur
 
 **System architecture**
 
-[![Smart Shoe Mat architecture showing the Raspberry Pi, AWS IoT Core, Lambda, MySQL, and Grafana](https://raw.githubusercontent.com/magicmyo/smart-shoe-mat/main/docs/images/system-architecture.png)](https://github.com/magicmyo/smart-shoe-mat/blob/main/docs/images/system-architecture.png)
+<a href="https://github.com/magicmyo/smart-shoe-mat/blob/main/docs/images/system-architecture.png"><img src="https://raw.githubusercontent.com/magicmyo/smart-shoe-mat/main/docs/images/system-architecture.png" width="420" alt="Smart Shoe Mat architecture showing the Raspberry Pi, AWS IoT Core, Lambda, MySQL, and Grafana" /></a>
 
 ## Enterprise work
 
