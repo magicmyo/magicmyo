@@ -76,6 +76,10 @@ A Raspberry Pi IoT prototype that detects wet footwear at an entrance. A pressur
   </tr>
 </table>
 
+**System architecture**
+
+[![Smart Shoe Mat architecture showing the Raspberry Pi, AWS IoT Core, Lambda, MySQL, and Grafana](https://raw.githubusercontent.com/magicmyo/smart-shoe-mat/main/docs/images/system-architecture.png)](https://github.com/magicmyo/smart-shoe-mat/blob/main/docs/images/system-architecture.png)
+
 ## Enterprise work
 
 - **Healthcare applications at NCS** — Owned application changes, deployments, and Level 2 production support for Singapore Ministry of Health systems. Built log monitoring and notifications, automated backups and data cleanup, and mentored three junior developers.
