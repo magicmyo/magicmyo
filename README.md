@@ -51,12 +51,14 @@ Auckland University of Technology STEM project for rural learners with limited i
 
 <table>
   <tr>
-    <td align="center"><a href="assets/offline-ai-tutor/software-architecture.png"><img src="assets/offline-ai-tutor/software-architecture.png" width="320" alt="Diagram of the local AI tutor software, browser interface, and on-device notes" /></a><br />Software architecture</td>
-    <td align="center"><a href="assets/offline-ai-tutor/hardware-architecture.png"><img src="assets/offline-ai-tutor/hardware-architecture.png" width="320" alt="Diagram of the Raspberry Pi hotspot connecting to learner devices" /></a><br />Hardware architecture</td>
+    <td align="center"><a href="assets/offline-ai-tutor/software-architecture.png"><img src="assets/offline-ai-tutor/software-architecture.png" width="220" alt="Diagram of the local AI tutor software, browser interface, and on-device notes" /></a><br />Software architecture</td>
+    <td align="center"><a href="assets/offline-ai-tutor/hardware-architecture.png"><img src="assets/offline-ai-tutor/hardware-architecture.png" width="220" alt="Diagram of the Raspberry Pi hotspot connecting to learner devices" /></a><br />Hardware architecture</td>
+    <td align="center"><a href="assets/offline-ai-tutor/hotspot-setup.png"><img src="assets/offline-ai-tutor/hotspot-setup.png" width="220" alt="Raspberry Pi hotspot and tutor endpoint setup" /></a><br />Hotspot setup</td>
   </tr>
   <tr>
-    <td align="center"><a href="assets/offline-ai-tutor/tutor-chat.jpg"><img src="assets/offline-ai-tutor/tutor-chat.jpg" width="320" alt="Mobile tutor chat showing note search, calculations, and a Python example" /></a><br />Tutor chat</td>
-    <td align="center"><a href="assets/offline-ai-tutor/hardware-setup.jpg"><img src="assets/offline-ai-tutor/hardware-setup.jpg" width="320" alt="Raspberry Pi connected to a USB Wi-Fi adapter" /></a><br />Raspberry Pi setup</td>
+    <td align="center"><a href="assets/offline-ai-tutor/tutor-chat.jpg"><img src="assets/offline-ai-tutor/tutor-chat.jpg" width="220" alt="Mobile tutor chat showing note search, calculations, and a Python example" /></a><br />Tutor chat</td>
+    <td align="center"><a href="assets/offline-ai-tutor/hardware-setup.jpg"><img src="assets/offline-ai-tutor/hardware-setup.jpg" width="220" alt="Raspberry Pi connected to a USB Wi-Fi adapter" /></a><br />Raspberry Pi setup</td>
+    <td></td>
   </tr>
 </table>
 
