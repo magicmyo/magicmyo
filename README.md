@@ -62,6 +62,20 @@ Auckland University of Technology STEM project for rural learners with limited i
   </tr>
 </table>
 
+### Smart Shoe Mat System
+
+A Raspberry Pi IoT prototype that detects wet footwear at an entrance. A pressure sensor detects when shoes are on the mat, and rain and moisture sensors check conditions. An RGB LED, buzzer, and spoken prompts give immediate feedback. The Pi publishes events over MQTT to AWS IoT Core, and AWS Lambda writes them to MySQL for monitoring.
+
+[View source](https://github.com/magicmyo/smart-shoe-mat) · [View system architecture](https://github.com/magicmyo/smart-shoe-mat/blob/main/docs/images/system-architecture.png)
+
+<table>
+  <tr>
+    <td align="center"><a href="https://github.com/magicmyo/smart-shoe-mat/blob/main/docs/images/prototype-enclosure.jpg"><img src="https://raw.githubusercontent.com/magicmyo/smart-shoe-mat/main/docs/images/prototype-enclosure.jpg" width="220" alt="Closed Raspberry Pi prototype enclosure with speaker and shoes on the mat" /></a><br />Assembled prototype</td>
+    <td align="center"><a href="https://github.com/magicmyo/smart-shoe-mat/blob/main/docs/images/prototype-electronics.jpg"><img src="https://raw.githubusercontent.com/magicmyo/smart-shoe-mat/main/docs/images/prototype-electronics.jpg" width="220" alt="Open enclosure showing the Raspberry Pi, breadboard, and sensors" /></a><br />Electronics</td>
+    <td align="center"><a href="https://github.com/magicmyo/smart-shoe-mat/blob/main/docs/images/prototype-side-view.jpg"><img src="https://raw.githubusercontent.com/magicmyo/smart-shoe-mat/main/docs/images/prototype-side-view.jpg" width="220" alt="Side view of the prototype showing the sensors and speaker beside the shoes" /></a><br />Side view</td>
+  </tr>
+</table>
+
 ## Enterprise work
 
 - **Healthcare applications at NCS** — Owned application changes, deployments, and Level 2 production support for Singapore Ministry of Health systems. Built log monitoring and notifications, automated backups and data cleanup, and mentored three junior developers.
