@@ -18,11 +18,14 @@ An open-source LaTeX editor that compiles documents to PDF in the browser using 
 
 <table>
   <tr>
-    <td align="center"><a href="assets/lightlatex/landing-page.png"><img src="assets/lightlatex/landing-page.png" width="128" alt="LightLaTeX landing page with offline editing and compilation features" /></a><br />Landing page</td>
-    <td align="center"><a href="assets/lightlatex/project-dashboard.png"><img src="assets/lightlatex/project-dashboard.png" width="128" alt="LightLaTeX project dashboard with search and project creation options" /></a><br />Projects</td>
-    <td align="center"><a href="assets/lightlatex/research-paper-editor.png"><img src="assets/lightlatex/research-paper-editor.png" width="128" alt="LightLaTeX source editor beside a compiled research paper" /></a><br />Research paper</td>
-    <td align="center"><a href="assets/lightlatex/cv-editor.png"><img src="assets/lightlatex/cv-editor.png" width="128" alt="LightLaTeX source editor beside a compiled CV" /></a><br />CV editor</td>
-    <td align="center"><a href="assets/lightlatex/usage-snapshot.png"><img src="assets/lightlatex/usage-snapshot.png" width="128" alt="LightLaTeX Google Analytics snapshot for 1 October to 20 November 2026" /></a><br />Usage</td>
+    <td align="center"><a href="assets/lightlatex/landing-page.png"><img src="assets/lightlatex/landing-page.png" width="220" alt="LightLaTeX landing page with offline editing and compilation features" /></a><br />Landing page</td>
+    <td align="center"><a href="assets/lightlatex/project-dashboard.png"><img src="assets/lightlatex/project-dashboard.png" width="220" alt="LightLaTeX project dashboard with search and project creation options" /></a><br />Projects</td>
+    <td align="center"><a href="assets/lightlatex/research-paper-editor.png"><img src="assets/lightlatex/research-paper-editor.png" width="220" alt="LightLaTeX source editor beside a compiled research paper" /></a><br />Research paper</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/lightlatex/cv-editor.png"><img src="assets/lightlatex/cv-editor.png" width="220" alt="LightLaTeX source editor beside a compiled CV" /></a><br />CV editor</td>
+    <td align="center"><a href="assets/lightlatex/usage-snapshot.png"><img src="assets/lightlatex/usage-snapshot.png" width="220" alt="LightLaTeX Google Analytics snapshot for 1 October to 20 November 2026" /></a><br />Usage</td>
+    <td></td>
   </tr>
 </table>
 
