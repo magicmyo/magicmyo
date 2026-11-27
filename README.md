@@ -49,6 +49,17 @@ Auckland University of Technology STEM project for rural learners with limited i
 
 [View source](https://github.com/magicmyo/offline_ai_tutor) · [Read the project report](https://github.com/magicmyo/offline_ai_tutor/blob/main/Personalized_Offline_Capable_AI_Tutoring_Agent_for_Rural_Education_final.pdf)
 
+<table>
+  <tr>
+    <td align="center"><a href="assets/offline-ai-tutor/software-architecture.png"><img src="assets/offline-ai-tutor/software-architecture.png" width="320" alt="Diagram of the local AI tutor software, browser interface, and on-device notes" /></a><br />Software architecture</td>
+    <td align="center"><a href="assets/offline-ai-tutor/hardware-architecture.png"><img src="assets/offline-ai-tutor/hardware-architecture.png" width="320" alt="Diagram of the Raspberry Pi hotspot connecting to learner devices" /></a><br />Hardware architecture</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="assets/offline-ai-tutor/tutor-chat.jpg"><img src="assets/offline-ai-tutor/tutor-chat.jpg" width="320" alt="Mobile tutor chat showing note search, calculations, and a Python example" /></a><br />Tutor chat</td>
+    <td align="center"><a href="assets/offline-ai-tutor/hardware-setup.jpg"><img src="assets/offline-ai-tutor/hardware-setup.jpg" width="320" alt="Raspberry Pi connected to a USB Wi-Fi adapter" /></a><br />Raspberry Pi setup</td>
+  </tr>
+</table>
+
 ## Enterprise work
 
 - **Healthcare applications at NCS** — Owned application changes, deployments, and Level 2 production support for Singapore Ministry of Health systems. Built log monitoring and notifications, automated backups and data cleanup, and mentored three junior developers.
@@ -56,8 +67,7 @@ Auckland University of Technology STEM project for rural learners with limited i
 
 ## Technical skills
 
-- **Backend and data** — C#, .NET, ASP.NET, SQL Server, REST APIs, RabbitMQ
-- **Frontend** — React, TypeScript, AngularJS
+- **Full-stack development** — C#, .NET, ASP.NET, SQL Server, REST APIs, RabbitMQ, React, TypeScript, AngularJS
 - **Operations** — PowerShell, Docker, Git, deployments and production support
 
 ## Education and recognition
