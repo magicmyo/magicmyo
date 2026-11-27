@@ -47,6 +47,14 @@ A personal media library for the web and Windows. It indexes local video files s
 
 [Explore LuxFlix](https://luxflix.app/)
 
+<table>
+  <tr>
+    <td align="center"><a href="assets/luxflix/home-and-library.png"><img src="assets/luxflix/home-and-library.png" width="240" alt="LuxFlix home with a featured title and library shelves" /></a><br />Home and library</td>
+    <td align="center"><a href="assets/luxflix/movie-details.png"><img src="assets/luxflix/movie-details.png" width="240" alt="LuxFlix movie details with a resume button and film stills" /></a><br />Movie details</td>
+    <td align="center"><a href="assets/luxflix/local-video-player.png"><img src="assets/luxflix/local-video-player.png" width="240" alt="LuxFlix local video player with subtitles and playback controls" /></a><br />Local video player</td>
+  </tr>
+</table>
+
 ### Offline AI Tutor
 
 Auckland University of Technology STEM project for rural learners with limited internet access. Students connect to a Raspberry Pi hotspot and ask questions through a browser. A Python and Flask backend runs the tutoring workflow with a local language model and can look up learning notes stored on the device.
